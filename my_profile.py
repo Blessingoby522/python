@@ -1,0 +1,15 @@
+# Create a variable
+first_name = input("Enter first name")
+middle_name = input("Enter middle name")
+last_name = input("Enter last name")
+local_government_area = input("Enter local Government Area")
+state = input("Enter state")
+course = input("Enter")
+print(first_name)
+print(middle_name)
+print(last_name)
+print(first_name, middle_name, last_name)
+print(local_government_area)
+print(state)
+print(course)
+#end
